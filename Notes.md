@@ -18,3 +18,6 @@ pour yunohost je dirais que ca se passe par ici... en python...
 https://github.com/YunoHost/yunohost/blob/unstable/src/yunohost/app.py#L240
 
 les config des appli sont dans: /etc/yunohost/apps/zzzzz/settings.yml
+
+qq'un a deja ouvert une demande dans ssowat qui presente le meme genre de probleme (meme si different...)
+https://github.com/Kloadut/SSOwat/issues/47
