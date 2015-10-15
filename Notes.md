@@ -1,5 +1,6 @@
 # autocofig de thunderburd... et manipulation de ssowat...
-https://forum.yunohost.org/t/autoconfig-thunderbird-et-ssowat/699/4
+- https://forum.yunohost.org/t/autoconfig-thunderbird-et-ssowat/699/4
+- https://github.com/tuxmouraille/well-known_ynh/tree/master/scripts
 
 # ajouter la possibiliter d'utiliser: https://domain.std/app/?sso
 utiliser dans: 
